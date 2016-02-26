@@ -1,4 +1,4 @@
-# Arduino Bluetooth Serial|
+# | Arduino Bluetooth Serial |
 ## Serial Communication between Arduino and PC via bluetooth module.
  
 ### Description

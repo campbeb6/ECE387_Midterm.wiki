@@ -19,5 +19,13 @@ use the mouse in their GUI. The mouse methods and constants I used were:
    *mousePressed(), a method that is called if the mouse is pressed
 Similar to the other methods I used within processing, I was familiar with these
 coming in to the project. All of these method references can easily be found at 
-processing's site below: 
+processing's site here: 
 [Processing references](https://processing.org/reference/)
+
+##Serial
+Unlike the other methods within processing, I was not familiar with accessing the serial
+library.  Fortunately, Processing provides easy access to my PC's serial COM ports, and 
+when my computer connects to the bluetooth module, it is mapped to one of the COM ports.
+This made it easy for me to send data from my PC to the bluetooth module by slightly 
+modifying the example found here:
+[Processing Serial Example](https://processing.org/reference/libraries/serial/Serial.html)

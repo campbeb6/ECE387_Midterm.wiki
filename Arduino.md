@@ -45,5 +45,6 @@
       connected to the speed pins on the arduino.
 
      A nice tutorial on this motor driver is attached below:
-     <http://www.instructables.com/id/Control-DC-and-stepper-motors-with-L298N-Dual-Moto/>
+    
+    <http://www.instructables.com/id/Control-DC-and-stepper-motors-with-L298N-Dual-Moto/>
         

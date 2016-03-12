@@ -10,7 +10,7 @@
 ### Materials
      *Arduino Mega board
      *PC (my laptop)
-     *bluetooth module
+     *H6-06 bluetooth module
      *L298n motor driver
      *wires, 2 DC motors, misc.
 

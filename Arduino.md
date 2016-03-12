@@ -1,5 +1,5 @@
 #Arduino Breakdown
-   ##I/O
+##   I/O
         *The arduino mega has a single input, the serial in from the bluetooth module.
          The tx pin on the bluetooth module is connected to the rx0 pin on the arduin0.
         *The arduino has 7 outputs. 
@@ -17,12 +17,12 @@
         *The arduino sets the directional pins high or low based on the drive mode.
         *The arduino sets the right and left motor speeds based on the speeds retrieved from the bluetooth module.
    
-   ##Power
+##   Power
         The entire system is powered from 8 AA batteries. These batteries produce a little less than 12V when strung
         together in series. The Motor driver has an internal voltage regulator that converts the 12V down to 5V, this 
         5V is used to power the arduino and subsequently the H6-06 bluetooth module. If more than 12V were to be supplied
         to the regulator on the motor driver, then a jumper would have to be removed and the 5V out pin from the motor 
         driver would have to be used as a 5V in pin to power the logic elements within the motor driver. This can be 
         better seen in the picture below.
-   ##motor driver
+##   Motor Driver
       ![L298n motor driver](http://www.fut-electronics.com/wp-content/uploads/2015/11/L298N_Motor_Driver_Connections.jpg)

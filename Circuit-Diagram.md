@@ -1,4 +1,4 @@
-![Circuit Diagram](https://github.com/campbeb6/ECE387_Midterm/blob/master/Circuit_Diagram.jpg?raw=true)
+![Circuit Diagram](https://github.com/campbeb6/ECE387_Midterm/blob/master/Circuit_Diagram.jpg?raw=true).
 
 ###Explained:
 This is my circuit diagram for the project

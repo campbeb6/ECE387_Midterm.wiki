@@ -22,11 +22,16 @@
          from the bluetooth module.
    
 ##   Power
-        The entire system is powered from 8 AA batteries. These batteries produce a little less than 12V when strung
-        together in series. The Motor driver has an internal voltage regulator that converts the 12V down to 5V, this 
-        5V is used to power the arduino and subsequently the H6-06 bluetooth module. If more than 12V were to be supplied
-        to the regulator on the motor driver, then a jumper would have to be removed and the 5V out pin from the motor 
-        driver would have to be used as a 5V in pin to power the logic elements within the motor driver. This can be 
-        better seen in the picture below.
+        The entire system is powered from 8 AA batteries. These batteries produce a little 
+        less than 12V when strung together in series. The Motor driver has an internal voltage 
+        regulator that converts the 12V down to 5V, this 5V is used to power the arduino and 
+        subsequently the H6-06 bluetooth module. If more than 12V were to be supplied to the 
+        regulator on the motor driver, then a jumper would have to be removed and the 5V out pin 
+        from the motor driver would have to be used as a 5V in pin to power the logic elements 
+        within the motor driver. This can be better seen in the picture below.
 ##   Motor Driver
 ![L298n motor driver](http://www.fut-electronics.com/wp-content/uploads/2015/11/L298N_Motor_Driver_Connections.jpg)
+     This motor driver is very simple and the code I used for it is directly from my ECE303 project.
+     The code for it can be found here: <https://github.com/campbeb6/ECE387_Midterm/blob/master/my_code/midterm_arduino/motor_driver.ino>
+     
+     

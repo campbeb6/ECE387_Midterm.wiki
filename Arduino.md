@@ -33,6 +33,8 @@
 ![L298n motor driver](http://www.fut-electronics.com/wp-content/uploads/2015/11/L298N_Motor_Driver_Connections.jpg).
     
      This motor driver is very simple and the code I used for it is directly from my ECE303 
-     project. The code for it can be found here: <https://github.com/campbeb6/ECE387_Midterm/blob/master/my_code/midterm_arduino/motor_driver.ino>
+     project. The code for it can be found here: 
+
+<https://github.com/campbeb6/ECE387_Midterm/blob/master/my_code/midterm_arduino/motor_driver.ino>
      
      

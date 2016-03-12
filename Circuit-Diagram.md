@@ -9,4 +9,5 @@ This is my circuit diagram for the project
 *The arduino is powered from the motor driver, and the bluetooth module 
 is powered from the arduino
 
+
 ![Circuit Diagram](https://github.com/campbeb6/ECE387_Midterm/blob/master/Circuit_Diagram.jpg?raw=true)

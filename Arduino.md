@@ -35,7 +35,7 @@
      This motor driver is very simple and the code I used for it is directly from my ECE303 
      project. The code for it can be found here: 
 
-[motor driver code]<https://github.com/campbeb6/ECE387_Midterm/blob/master/my_code/midterm_arduino/motor_driver.ino>
+[motor driver code](https://github.com/campbeb6/ECE387_Midterm/blob/master/my_code/midterm_arduino/motor_driver.ino)
      
      The image above shows how the motordriver is interfaced with its respective hardware:
      *The batteries connect to "driver power input" and ground

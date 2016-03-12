@@ -37,4 +37,10 @@
 
 <https://github.com/campbeb6/ECE387_Midterm/blob/master/my_code/midterm_arduino/motor_driver.ino>
      
-     
+     The image above shows how the motordriver is interfaced with its respective hardware:
+        *The batteries connect to "driver power input" and ground
+        *The "5V our or logic in" connects to the vin pin on the arduino
+        *Outputs A and B hook up to DC motors
+        *The jumpers on "Enable A and Enable B" are removed, and the revealed pins are
+         connected to the speed pins on the arduino.
+        

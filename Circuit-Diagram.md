@@ -1,3 +1,5 @@
+![Circuit Diagram](https://github.com/campbeb6/ECE387_Midterm/blob/master/Circuit_Diagram.jpg?raw=true)
+
 ##Circuit Diagram
 This is my circuit diagram for the project
 *The LED represents the H6-06 bluetooth module
@@ -10,4 +12,3 @@ This is my circuit diagram for the project
 is powered from the arduino
 
 
-![Circuit Diagram](https://github.com/campbeb6/ECE387_Midterm/blob/master/Circuit_Diagram.jpg?raw=true)
